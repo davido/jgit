@@ -156,8 +156,8 @@ maven_jar(
 
 maven_jar(
     name = "servlet-api",
-    artifact = "jakarta.servlet:jakarta.servlet-api:6.0.0",
-    sha1 = "abecc699286e65035ebba9844c03931357a6a963",
+    artifact = "jakarta.servlet:jakarta.servlet-api:5.0.0",
+    sha1 = "2e6b8ccde55522c879434ddec3714683ccae6867",
 )
 
 maven_jar(
@@ -240,54 +240,55 @@ maven_jar(
     sha1 = "853ce06c11316b33a8eae5e9095da096a9528b8f",
 )
 
-JETTY_VER = "12.1.0"
+JETTY_VER = "11.0.20"
 
 maven_jar(
     name = "jetty-servlet",
-    artifact = "org.eclipse.jetty.ee10:jetty-ee10-servlet:" + JETTY_VER,
-    sha1 = "56c5180952f23a6af4d8f7e34e84a838c7d284cb",
+    artifact = "org.eclipse.jetty:jetty-servlet:" + JETTY_VER,
+    sha1 = "a1d845eb6cec5d4667daffd0028a642fb3a9103c",
+    src_sha1 = "61ff906fa41d8fe313148c32ed7af4750bfed989",
 )
 
 maven_jar(
     name = "jetty-security",
     artifact = "org.eclipse.jetty:jetty-security:" + JETTY_VER,
-    sha1 = "5fb2a02cc342fd132e5a358ecbb4479aabf58a3a",
+    sha1 = "610df128b530f3edde46f784b42aa60bd46375c5",
+    src_sha1 = "21c82fbce2ddc9cf0e5bdd2de31e99312079b44c",
 )
 
 maven_jar(
     name = "jetty-server",
     artifact = "org.eclipse.jetty:jetty-server:" + JETTY_VER,
-    sha1 = "a53a5d0d03aaeab03908ff854cdd5e9ee256efca",
-)
-
-maven_jar(
-    name = "jetty-session",
-    artifact = "org.eclipse.jetty:jetty-session:" + JETTY_VER,
-    sha1 = "be1be354522861b72fdaade01f798ad7f6ffbac4",
+    sha1 = "4b42686cc172c2dc68014ae62800ba49cef1fc68",
+    src_sha1 = "9df80a893fa573e0b1d4d186bf73db6966f26f64",
 )
 
 maven_jar(
     name = "jetty-http",
     artifact = "org.eclipse.jetty:jetty-http:" + JETTY_VER,
-    sha1 = "d74935bc8eb25780453dfd0a2e93c2729b566e79",
+    sha1 = "1673815598a7932110813edbcd9b5be6f354937b",
+    src_sha1 = "d75c02dedd8bc91cc8ab5a175c7b4157d86d3996",
 )
 
 maven_jar(
     name = "jetty-io",
     artifact = "org.eclipse.jetty:jetty-io:" + JETTY_VER,
-    sha1 = "611910afde7e9a2cfda3cad1ec1466cdba55e444",
+    sha1 = "2095d70a6089a6af5ad22d3c8ea0887e3d56f776",
+    src_sha1 = "cfd54d4686deb71272af25f01f150f035cf7e206",
 )
 
 maven_jar(
     name = "jetty-util",
     artifact = "org.eclipse.jetty:jetty-util:" + JETTY_VER,
-    sha1 = "e0d96b47d0289006941757352c6fe7e5d9370c3b",
+    sha1 = "6b72e01745c0fa15037d034ae699b059180862d9",
+    src_sha1 = "7dfc8ca46ba4f92a14a74d20f7c5842122da797f",
 )
 
 maven_jar(
     name = "jetty-util-ajax",
     artifact = "org.eclipse.jetty:jetty-util-ajax:" + JETTY_VER,
-    sha1 = "26c44a954086af8518fcb311c94c5703f1d3093b",
+    sha1 = "2ca8b1f9ecf1f3c0d7456d6a7535df2c91f319ec",
+    src_sha1 = "b6166377c13014b299e69aa57af741d1fd4aaaa0",
 )
 
 BOUNCYCASTLE_VER = "1.81"
